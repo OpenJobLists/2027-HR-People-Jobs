@@ -1,7 +1,7 @@
 # 2027 US HR, Recruiting & People Operations Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/244%20US%20Jobs-2563EB?style=for-the-badge" alt="244 US Jobs">
+  <img src="https://img.shields.io/badge/247%20US%20Jobs-2563EB?style=for-the-badge" alt="247 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-HR-People-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-HR-People-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,14 +11,14 @@
   </a>
 </p>
 
-Daily updated list of US Human Resources, Talent Acquisition, People Operations, and Compensation openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Human Resources, Talent Acquisition, People Operations, and Compensation openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (244 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
+- [All US Openings](README.md) (247 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
 - [Internships](INTERNSHIPS.md) (8 active)
 - [New Grad & Entry-Level](NEW_GRAD.md) (5 active)
-- [Remote (US)](REMOTE.md) (37 active)
+- [Remote (US)](REMOTE.md) (38 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -47,8 +47,8 @@ Daily updated list of US Human Resources, Talent Acquisition, People Operations,
 | <a href="https://cohere.com"><strong>Cohere</strong></a> | People Operations Generalist | New York, NY +1 (Remote) | $95k–$125k | <a href="https://jobs.ashbyhq.com/cohere/9635da1d-2fb1-4738-818c-89d4d472dd15/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | Office Manager, SF | San Francisco, CA | $120k–$165k | <a href="https://jobs.ashbyhq.com/ramp/24e4023e-6923-4ada-8af3-4716d047fc29/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | M&A Recruiter, People | San Francisco, CA | $216k–$295k | <a href="https://jobs.ashbyhq.com/openai/6c6f0e3b-56b1-4431-bb83-0f400772c730/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
-| <a href="https://www.notion.so"><strong>Notion</strong></a> | Global Equity Admin | San Francisco, CA +1 | - | <a href="https://jobs.ashbyhq.com/notion/1bee97c0-721a-43a0-8e76-5b6a28b4ab90/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Executive Sourcer | San Francisco, CA +3 | $216k–$240k | <a href="https://jobs.ashbyhq.com/openai/bf1a20b9-f034-4c48-ae0b-f27139654ce0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
+| <a href="https://www.notion.so"><strong>Notion</strong></a> | Global Equity Admin | San Francisco, CA +1 | - | <a href="https://jobs.ashbyhq.com/notion/1bee97c0-721a-43a0-8e76-5b6a28b4ab90/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Executive Recruiting Coordinator | San Francisco, CA | $145k–$171k | <a href="https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Recruiting Coordinator | San Francisco, CA +1 | $120k–$131k | <a href="https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <a href="https://openai.com"><strong>OpenAI</strong></a> | Recruiting Coordinator Lead | San Francisco, CA +1 | $171k–$190k | <a href="https://jobs.ashbyhq.com/openai/1f68b933-1b7f-46dd-9c55-6fe09f47fab7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
@@ -109,7 +109,10 @@ Daily updated list of US Human Resources, Talent Acquisition, People Operations,
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Array Behavioral Care</strong> | Full-Time Temporary HR Specialist | Remote (Chicago, IL) | - | <a href="https://jobs.ashbyhq.com/array-behavioral-care/1dce4137-6c79-40bf-bd23-4e40f91f0728/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 7d |
+| <strong>Sfgiants</strong> | People Operations Business Partner (Bilingual -Spanish Speaking) | San Francisco, CA | $110k–$130k | <a href="https://jobs.lever.co/sfgiants/cf0db458-fef2-4843-9f58-72d5eb76ee18"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 7d |
 | <strong>Jamcity</strong> | HRIS Generalist | Culver City, CA | $80k–$100k | <a href="https://jobs.lever.co/jamcity/d514ca9e-a3bb-45fc-8de1-74c873cba180"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 11d |
+| <strong>ALSO</strong> | Director of People Operations | Palo Alto, CA | - | <a href="https://jobs.ashbyhq.com/Ridealso/0c7b0ca3-2667-4708-ac9b-93a8dce99b40/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 12d |
 | <strong>Ashby</strong> | HR Business Partner, EPD | Remote, US | $160k–$220k | <a href="https://jobs.ashbyhq.com/Ashby/ebd055d2-aaa0-4ecc-ad6f-9d284d153db5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Opengov</strong> | Recruiter II | Georgia +1 | $85k–$90k | <a href="https://jobs.ashbyhq.com/opengov/113bd043-2cf8-415c-a558-ead221979294/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
 | <strong>Base Power</strong> | Talent Partner (Technical Operations) | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/aeaef7c4-5232-4c83-9c28-1c1b91e38523/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
@@ -281,7 +284,7 @@ Daily updated list of US Human Resources, Talent Acquisition, People Operations,
 | <strong>Hadrian Automation</strong> | Sourcer | Los Angeles, CA +2 | $100k–$225k | <a href="https://jobs.ashbyhq.com/hadrian-automation/c7ade3c5-6aa5-4afd-86b2-b1511a4e777e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 106d |
 | <strong>Hadrian Automation</strong> | Sourcer | Austin, TX | - | <a href="https://jobs.ashbyhq.com/hadrian-automation/e9ffc54a-2e01-428f-9cd2-4bf5a767694c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 106d |
 | <strong>Commure</strong> | Senior People Business Partner | Mountain View, CA | $120k–$160k | <a href="https://jobs.ashbyhq.com/Commure/5ab2987a-d1f0-4395-8ccc-ad3116ba8dca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 109d |
-| <strong>D Matrix</strong> | Senior HR Generalist | Santa Clara, CA | $120k–$180k | <a href="https://jobs.ashbyhq.com/d-Matrix/8da7f188-0e02-458c-992a-439bcc693503/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 109d |
+| <strong>D Matrix</strong> | Senior HR Generalist | Santa Clara, CA | $120k–$180k | <a href="https://jobs.ashbyhq.com/d-Matrix/8da7f188-0e02-458c-992a-439bcc693503/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 110d |
 | <strong>Fluidstack</strong> | Talent Lead | Austin, TX +1 | $251k–$311k | <a href="https://jobs.ashbyhq.com/fluidstack/db7b3e3e-f16e-4522-b569-10afdf3b31a6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 111d |
 | <strong>Nooks</strong> | Senior Technical Recruiter | San Francisco, CA | $175k–$230k | <a href="https://jobs.ashbyhq.com/nooks/041e0f3c-db51-42e9-ad8f-a8ebd71ce4d7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 111d |
 | <strong>Fluidstack</strong> | Sr Talent Team Lead - Software | Austin, TX +1 | $251k–$311k | <a href="https://jobs.ashbyhq.com/fluidstack/346b392e-9972-45c1-9d06-36a916d648e5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 112d |
