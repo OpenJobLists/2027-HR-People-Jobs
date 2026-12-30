@@ -1,14 +1,14 @@
 # 2027 US HR, Recruiting & People Operations Jobs: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/37%20US%20Jobs-2563EB?style=for-the-badge" alt="37 US Jobs">
+  <img src="https://img.shields.io/badge/38%20US%20Jobs-2563EB?style=for-the-badge" alt="38 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-HR-People-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-HR-People-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US HR, Recruiting & People Operations Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US HR, Recruiting & People Operations Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Array Behavioral Care</strong> | Full-Time Temporary HR Specialist | Remote (Chicago, IL) | - | <a href="https://jobs.ashbyhq.com/array-behavioral-care/1dce4137-6c79-40bf-bd23-4e40f91f0728/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 7d |
 | <a href="https://drata.com"><strong>Drata</strong></a> | HRIS Implementation Contractor | Remote, US | $40–$50/hr | <a href="https://jobs.ashbyhq.com/drata/49010584-232d-423d-86e7-df9d08ac1142/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 19d |
 | <a href="https://drata.com"><strong>Drata</strong></a> | Senior HRIS Implementation Contractor | Remote, US | $80–$90/hr | <a href="https://jobs.ashbyhq.com/drata/47988c97-85f8-4b80-a115-48af3835ce38/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 19d |
 | <strong>Ashby</strong> | HR Business Partner, EPD | Remote, US | $160k–$220k | <a href="https://jobs.ashbyhq.com/Ashby/ebd055d2-aaa0-4ecc-ad6f-9d284d153db5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
